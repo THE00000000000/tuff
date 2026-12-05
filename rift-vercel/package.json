@@ -1,0 +1,12 @@
+{
+  "name": "rift",
+  "private": true,
+  "type": "module",
+  "description": "Rift: a first-person melee arena game, with player accounts on Vercel Functions and a private Vercel Blob store.",
+  "dependencies": {
+    "@vercel/blob": "2.9.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
